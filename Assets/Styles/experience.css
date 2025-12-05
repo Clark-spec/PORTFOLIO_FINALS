@@ -1,0 +1,119 @@
+/* ===== EXPERIENCE SECTION ===== */
+.experience-section {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.experience-section h1 {
+    font-size: 48px;
+    margin-bottom: 40px;
+    color: #01eeff;
+    text-shadow: 0 0 15px #01eeff;
+    animation: glow 2s ease-in-out infinite alternate;
+    letter-spacing: 2px;
+}
+
+.experience-section h1 span {
+    color: #ffffff;
+    text-shadow: 0 0 15px #ffffff;
+}
+
+/* ===== LIST ===== */
+.experience-list {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0;
+    list-style: none;
+}
+
+.experience-list li {
+    background: rgba(18, 18, 18, 0.85);
+    border-left: 4px solid #01eeff;
+    border-radius: 12px;
+    padding: 25px 30px;
+    margin-bottom: 35px;
+    box-shadow: 0 0 20px rgba(1, 238, 255, 0.25);
+    backdrop-filter: blur(6px);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeUp 0.8s ease forwards;
+}
+
+/* Hover effect */
+.experience-list li:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 0 35px rgba(14, 219, 255, 0.7);
+}
+
+/* ===== IMAGE EFFECTS ===== */
+.lay2 {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+/* Image glow + zoom on hover */
+.experience-list li:hover .lay2 {
+    transform: scale(1.03);
+    filter: brightness(1.2) drop-shadow(0 0 12px #01eeff);
+}
+
+/* ===== TEXT CONTENT ===== */
+.experience-list h3 {
+    color: #01eeff;
+    text-shadow: 0 0 10px #01eeff;
+    margin-bottom: 10px;
+    font-size: 25px;
+    animation: glow 1.8s ease-in-out infinite alternate;
+}
+
+.experience-list p {
+    color: #d0d0d0;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+.experience-list .date {
+    color: #ffffff;
+    font-size: 14px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    text-shadow: 0 0 8px #ffffff;
+}
+/* ===== KEYFRAMES ===== */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes glow {
+    0% { text-shadow: 0 0 10px #01eeff; }
+    100% { text-shadow: 0 0 20px #01eeff; }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .experience-section h1 {
+        font-size: 36px;
+    }
+
+    .experience-list li {
+        padding: 20px;
+    }
+
+    .lay2 {
+        height: auto;
+    }
+
+    .experience-list h3 {
+        font-size: 20px;
+    }
+}
